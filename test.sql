@@ -1,5 +1,6 @@
--- docker run -d --rm --name pg_test -e POSTGRES_USER=root -e POSTGRES_DB=defaultdb -e POSTGRES_PASSWORD=xxxxxx mshlz/postgres:16.4 postgres -c wal_level=logical
+-- docker run -d --rm --name pg_test -e POSTGRES_USER=root -e POSTGRES_DB=defaultdb -e POSTGRES_PASSWORD=xxxxxx mshlz/postgres:16.6 postgres -c wal_level=logical
 -- docker exec -it pg_test psql defaultdb
+-- docker rm -f pg_test
 
 CREATE EXTENSION IF NOT EXISTS ltree;
 CREATE EXTENSION IF NOT EXISTS btree_gin;
